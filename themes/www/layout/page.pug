@@ -1,0 +1,47 @@
+extends includes/layout
+
+
+block head-title
+  script(src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js")
+
+block body-header
+  include includes/header
+
+block body-main
+  //- Events - mosonry Efect
+  .container-full
+    .fondo
+      img(src="/img/svg/top.svg" alt="" srcset="")
+    .page-container 
+      h2 Title Event 
+      p Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi porro ducimus architecto, sint explicabo dolor nobis eligendi expedita, ea dicta adipisci pariatur odit modi itaque minima aliquam. Illo, voluptatibus cum.
+      ul 
+        li 
+          a(href="/") Link 
+        li 
+          a Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        li 
+          a Aliquam voluptates dignissimos adipisci tempora voluptate 
+        li 
+          a excepturi at placeat magni consequuntur sint! Aperiam, 
+        li 
+          a atque vel cupiditate ut eaque facere 
+        li 
+          a esse deleniti repellat?
+        
+      img(src="https://img.freepik.com/vector-gratis/coleccion-separadores-tribales_1261-2.jpg?w=740&t=st=1676855089~exp=1676855689~hmac=8283e392188b785550f01eb7085cbac0f6b620c93cd493b1698f8e6255043e4a", alt="", srcset="")
+
+      p Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iusto voluptate nobis excepturi harum. Eaque officiis dolore autem ipsam voluptatibus tempora quam minima explicabo, porro placeat, nesciunt aliquid, natus dignissimos maxime! Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia, commodi corporis rerum soluta, doloremque ratione repellat consequuntur accusantium cumque, reprehenderit inventore maiores. Assumenda illo nam possimus maiores eveniet. Magni, harum.
+    
+      a(href="/").enlace Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iusto
+        
+    .fondo
+      img(src="/img/svg/bottom.svg" alt="" srcset="")
+
+block body-footer
+  include includes/footer
+  script(src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.js")
+  script(src="https://unpkg.com/imagesloaded@4/imagesloaded.pkgd.js")
+  script(src='/js/masonry.js')
+
+

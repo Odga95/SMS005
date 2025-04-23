@@ -1,0 +1,49 @@
+doctype html
+html(lang='es')
+  head
+    meta(charset='utf-8')
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    block head-meta
+
+    block head-title
+
+    //----------- Normal -------------------
+    link(href='/favicon.ico' type='image/x-icon' rel='shortcut icon')
+    link(rel='preconnect' href='https://fonts.googleapis.com')
+    link(rel='preconnect' href='https://fonts.gstatic.com' crossorigin)
+    link(href='https://fonts.googleapis.com/css2?family=Aclonica&family=Josefin+Sans:wght@300&display=swap' rel='stylesheet')
+    link(rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer")
+    link(rel='stylesheet' href='/css/style.css')
+    link(rel='stylesheet' href='/css/custom.css')
+
+    //----------- Slider -------------------
+    link(rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css")
+    script(src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js")
+    script(src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js")
+
+
+    //----------- Swiper -------------------
+    link(rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css")
+    
+
+    //- if (config.banaky.cookies)
+    //-   link(rel='stylesheet' href='/css/cookies-consent.css')
+
+  body
+    block body-header
+    block body-main
+    block body-footer
+    script(src='/js/general.js')
+
+    //- script(type='application/javascript').
+    //-   var apiUrl = !{JSON.stringify(config.apiUrl)};
+    //-   var siteId = !{JSON.stringify(config.site)};
+    //-   var contactUrl = apiUrl + '/sites/' + siteId + '/contact';
+    //-   console.log(contactUrl)
+
+    //- if (config.banaky.cookies)
+    //-   script(src='/js/cookies-config.js')
+    //-   script(src='/js/cookies-consent.js')
+    //- if (config.banaky.htmlScripts)
+    //-   | !{config.banaky.htmlScripts}
+    

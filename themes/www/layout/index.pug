@@ -1,0 +1,240 @@
+extends includes/layout
+
+
+block head-title
+  script(src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js")
+
+
+block body-header
+  include includes/header
+
+
+block body-main
+  //- Slider
+  .container-full
+    .container-slider
+      .banner-slider
+        ul.bxslider
+          li.slide-item(style="wi")
+            img(src="https://pbs.twimg.com/media/B-PkpckCAAAbkW1.jpg:large" alt="")
+            .info-slide
+              p.text-one.color-first esta buscando una cotización
+              p.text-text Formamos personal altamente capacitado en el que pueden confiar toda su operación.
+              p.text-two: Solicite su cotización
+              p.text-three: a(href="#") Cotización
+
+          li.slide-item
+            img(src="https://images.pexels.com/photos/917594/pexels-photo-917594.jpeg" alt="")
+            .info-slide
+              p.text-one.color-first esta buscando una cotización
+              p.text-two solicite #[span.text-center su] cotización
+              p.text-three: a(href="#") Cotización
+
+          li.slide-item
+            img(src="https://images.pexels.com/photos/1209843/pexels-photo-1209843.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="")
+            .info-slide
+              p.text-one.color-first esta buscando una cotización
+              p.text-text Formamos personal altamente capacitado en el que pueden confiar toda su operación.
+              p.text-two solicite #[span.text-center su] cotización
+              p.text-three: a(href="#") Cotización
+  //- Blog Swiper
+  .container-full
+    .container
+      //- Slider main container
+      section.swiper
+        h2 News
+        //- Additional required wrapper
+        .swiper-wrapper
+          //- Slides - Card
+          a(href="/") 
+            .swiper-slide
+              .image
+                img(src="https://rare-gallery.com/thumbs/520701-performance.jpg" alt="")
+              .info 
+                a.tag(href="http://") NUEVO ALBUM
+                a.title(href="/") Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis quia vitae eaque ducimus adipisci, iste, blanditiis, aspernatur eveniet quaerat molestias dolorum? Omnis provident quis quam tenetur, nulla officiis iste eos!
+                p David Burbano
+                .fondo
+                  img(src="https://rare-gallery.com/thumbs/520701-performance.jpg" alt="")
+          a(href="/") 
+            .swiper-slide
+              .image
+                img(src="https://rare-gallery.com/thumbs/525942-singer-microphone.jpg" alt="")
+              .info 
+                a.tag(href="http://") NUEVO ALBUM
+                a.title(href="/") Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis quia vitae eaque ducimus adipisci, iste, blanditiis, aspernatur eveniet quaerat molestias dolorum? Omnis provident quis quam tenetur, nulla officiis iste eos!
+                p David Burbano
+                .fondo
+                  img(src="https://rare-gallery.com/thumbs/525942-singer-microphone.jpg" alt="")
+          a(href="/") 
+            .swiper-slide
+              .image
+                img(src="https://img.freepik.com/free-photo/expressive-black-model-with-colorful-powder_23-2149339795.jpg?w=740&t=st=1673048670~exp=1673049270~hmac=769e904e430752efdce7ca2f06520ae98c96de1ed1389f66eca7a769b2f3fda8" alt="")
+              .info 
+                a.tag(href="http://") NUEVO ALBUM
+                a.title(href="/") Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis quia vitae eaque ducimus adipisci, iste, blanditiis, aspernatur eveniet quaerat molestias dolorum? Omnis provident quis quam tenetur, nulla officiis iste eos!
+                p David Burbano
+                .fondo
+                  img(src="https://img.freepik.com/free-photo/expressive-black-model-with-colorful-powder_23-2149339795.jpg?w=740&t=st=1673048670~exp=1673049270~hmac=769e904e430752efdce7ca2f06520ae98c96de1ed1389f66eca7a769b2f3fda8" alt="")
+          a(href="/") 
+            .swiper-slide
+              .image
+                img(src="https://rare-gallery.com/thumbs/520701-performance.jpg" alt="")
+              .info 
+                a.tag(href="http://") NUEVO ALBUM
+                a.title(href="/") Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis quia vitae eaque ducimus adipisci, iste, blanditiis, aspernatur eveniet quaerat molestias dolorum? Omnis provident quis quam tenetur, nulla officiis iste eos!
+                p David Burbano
+                .fondo
+                  img(src="https://rare-gallery.com/thumbs/520701-performance.jpg" alt="")
+          a(href="/") 
+            .swiper-slide
+              .image
+                img(src="https://rare-gallery.com/thumbs/525942-singer-microphone.jpg" alt="")
+              .info 
+                a.tag(href="http://") NUEVO ALBUM
+                a.title(href="/") Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis quia vitae eaque ducimus adipisci, iste, blanditiis, aspernatur eveniet quaerat molestias dolorum? Omnis provident quis quam tenetur, nulla officiis iste eos!
+                p David Burbano
+                .fondo
+                  img(src="https://rare-gallery.com/thumbs/525942-singer-microphone.jpg" alt="")
+          a(href="/") 
+            .swiper-slide
+              .image
+                img(src="https://rare-gallery.com/thumbs/520701-performance.jpg" alt="")
+              .info 
+                a.tag(href="http://") NUEVO ALBUM
+                a.title(href="/") Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis quia vitae eaque ducimus adipisci, iste, blanditiis, aspernatur eveniet quaerat molestias dolorum? Omnis provident quis quam tenetur, nulla officiis iste eos!
+                p David Burbano
+                .fondo
+                  img(src="https://rare-gallery.com/thumbs/520701-performance.jpg" alt="")
+          a(href="/") 
+            .swiper-slide
+              .image
+                img(src="https://rare-gallery.com/thumbs/525942-singer-microphone.jpg" alt="")
+              .info 
+                a.tag(href="http://") NUEVO ALBUM
+                a.title(href="/") Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis quia vitae eaque ducimus adipisci, iste, blanditiis, aspernatur eveniet quaerat molestias dolorum? Omnis provident quis quam tenetur, nulla officiis iste eos!
+                p David Burbano
+                .fondo
+                  img(src="https://rare-gallery.com/thumbs/525942-singer-microphone.jpg" alt="")
+          a(href="/") 
+            .swiper-slide
+              .image
+                img(src="https://img.freepik.com/free-photo/expressive-black-model-with-colorful-powder_23-2149339795.jpg?w=740&t=st=1673048670~exp=1673049270~hmac=769e904e430752efdce7ca2f06520ae98c96de1ed1389f66eca7a769b2f3fda8" alt="")
+              .info 
+                a.tag(href="http://") NUEVO ALBUM
+                a.title(href="/") Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis quia vitae eaque ducimus adipisci, iste, blanditiis, aspernatur eveniet quaerat molestias dolorum? Omnis provident quis quam tenetur, nulla officiis iste eos!
+                p David Burbano
+                .fondo
+                  img(src="https://img.freepik.com/free-photo/expressive-black-model-with-colorful-powder_23-2149339795.jpg?w=740&t=st=1673048670~exp=1673049270~hmac=769e904e430752efdce7ca2f06520ae98c96de1ed1389f66eca7a769b2f3fda8" alt="")
+          a(href="/") 
+            .swiper-slide
+              .image
+                img(src="https://img.freepik.com/free-photo/expressive-black-model-with-colorful-powder_23-2149339795.jpg?w=740&t=st=1673048670~exp=1673049270~hmac=769e904e430752efdce7ca2f06520ae98c96de1ed1389f66eca7a769b2f3fda8" alt="")
+              .info 
+                a.tag(href="http://") NUEVO ALBUM
+                a.title(href="/") Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis quia vitae eaque ducimus adipisci, iste, blanditiis, aspernatur eveniet quaerat molestias dolorum? Omnis provident quis quam tenetur, nulla officiis iste eos!
+                p David Burbano
+                .fondo
+                  img(src="https://img.freepik.com/free-photo/expressive-black-model-with-colorful-powder_23-2149339795.jpg?w=740&t=st=1673048670~exp=1673049270~hmac=769e904e430752efdce7ca2f06520ae98c96de1ed1389f66eca7a769b2f3fda8" alt="")
+
+        //- navigation buttons
+        .swiper-button-prev
+        .swiper-button-next
+
+        
+  //- Events - mosonry Efect
+  .container-full.margin--top
+    .fondo
+      img(src="img/svg/top.svg" alt="" srcset="")
+    .events-container 
+      .section-title
+        h2 Eventos
+      .grid 
+        .grid-sizer
+        .gutter-sizer
+        .grid-item
+          .card-event 
+            a(href="/").image 
+              img(src="https://img.freepik.com/free-photo/large-group-fans-with-arms-raised-having-fun-music-concert-night_637285-584.jpg?w=740&t=st=1673060106~exp=1673060706~hmac=42f892a49bf041a5c5728a67288422aaca877b82a8e41052fa4e36f7f1923b25" alt="" srcset="")
+            .content 
+              a(href="/").title Enim alias esse amet officia ea vitae non repellendus tempora.
+              .date Cosmocentro / 15 Ene 2023
+              p Lorem ipsum dolor sit amet consectetur, adipisicing elit. Enim alias esse amet officia ea vitae non. Repellendus, tempora eos voluptatum ullam quos obcaecati accusantium expedita harum eaque cumque itaque delectus!
+              a(href="/").button Seguir leyendo
+        .grid-item
+          .card-event 
+            a(href="/").image 
+              img(src="https://img.freepik.com/free-photo/large-group-fans-with-arms-raised-having-fun-music-concert-night_637285-584.jpg?w=740&t=st=1673060106~exp=1673060706~hmac=42f892a49bf041a5c5728a67288422aaca877b82a8e41052fa4e36f7f1923b25" alt="" srcset="")
+            .content 
+              a(href="/").title Enim alias esse amet officia ea vitae non repellendus tempora.
+              .date Cosmocentro / 15 Ene 2023
+              p Lorem ipsum dolor sit amet consectetur, adipisicing elit. Enim alias esse amet officia ea vitae non. Repellendus, tempora eos voluptatum ullam quos obcaecati accusantium expedita harum eaque cumque itaque delectus!
+              a(href="/").button Seguir leyendo
+        .grid-item
+          .card-event 
+            a(href="http://").image 
+              img(src="https://img.freepik.com/free-photo/close-up-recording-video-with-smartphone-during-concert-toned-picture_1153-6815.jpg?w=360&t=st=1673132078~exp=1673132678~hmac=0432e7089cd1cf2de29d8c15b4ca2b49408fb21e17ed36dc6c419ad4c316e478" alt="" srcset="")
+            .content 
+              a(href="http://").title Enim alias esse amet officia ea vitae non repellendus tempora.
+              .date Cosmocentro / 15 Ene 2023
+              p Lorem ipsum dolor sit amet consectetur, adipisicing elit. Enim alias esse amet officia ea vitae non. Repellendus, tempora eos voluptatum ullam quos obcaecati accusantium expedita harum eaque cumque itaque delectus!
+              a(href="http://").button Seguir leyendo
+        .grid-item
+          .card-event 
+            a(href="/").image 
+              img(src="https://img.freepik.com/free-photo/large-group-fans-with-arms-raised-having-fun-music-concert-night_637285-584.jpg?w=740&t=st=1673060106~exp=1673060706~hmac=42f892a49bf041a5c5728a67288422aaca877b82a8e41052fa4e36f7f1923b25" alt="" srcset="")
+            .content 
+              a(href="/").title Enim alias esse amet officia ea vitae non repellendus tempora.
+              .date Cosmocentro / 15 Ene 2023
+              p Lorem ipsum dolor sit amet consectetur, adipisicing elit. Enim alias esse amet officia ea vitae non. Repellendus, tempora eos voluptatum ullam quos obcaecati accusantium expedita harum eaque cumque itaque delectus!
+              a(href="/").button Seguir leyendo
+        .grid-item
+          .card-event 
+            a(href="http://").image 
+              img(src="https://img.freepik.com/free-photo/close-up-recording-video-with-smartphone-during-concert-toned-picture_1153-6815.jpg?w=360&t=st=1673132078~exp=1673132678~hmac=0432e7089cd1cf2de29d8c15b4ca2b49408fb21e17ed36dc6c419ad4c316e478" alt="" srcset="")
+            .content 
+              a(href="http://").title Enim alias esse amet officia ea vitae non repellendus tempora.
+              .date Cosmocentro / 15 Ene 2023
+              p Lorem ipsum dolor sit amet consectetur, adipisicing elit. Enim alias esse amet officia ea vitae non. Repellendus, tempora eos voluptatum ullam quos obcaecati accusantium expedita harum eaque cumque itaque delectus!
+              a(href="http://").button Seguir leyendo
+        .grid-item
+          .card-event 
+            a(href="/").image 
+              img(src="https://img.freepik.com/free-photo/large-group-fans-with-arms-raised-having-fun-music-concert-night_637285-584.jpg?w=740&t=st=1673060106~exp=1673060706~hmac=42f892a49bf041a5c5728a67288422aaca877b82a8e41052fa4e36f7f1923b25" alt="" srcset="")
+            .content 
+              a(href="/").title Enim alias esse amet officia ea vitae non repellendus tempora.
+              .date Cosmocentro / 15 Ene 2023
+              p Lorem ipsum dolor sit amet consectetur, adipisicing elit. Enim alias esse amet officia ea vitae non. Repellendus, tempora eos voluptatum ullam quos obcaecati accusantium expedita harum eaque cumque itaque delectus!
+              a(href="/").button Seguir leyendo
+        
+    .fondo
+      img(src="img/svg/bottom.svg" alt="" srcset="")
+  //- Music - Track/Album
+  .container-full
+    .container 
+      .title-spotify-section
+        hr
+        h2  DESTACADOS
+        hr
+      .spotify-list.track
+        
+        <iframe src="https://open.spotify.com/embed/track/003vvx7Niy0yvhvHt4a68B?si=2e60f400352c4f24" width="300" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+        <iframe src="https://open.spotify.com/embed/track/003vvx7Niy0yvhvHt4a68B?si=2e60f400352c4f24" width="300" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+        <iframe src="https://open.spotify.com/embed/track/003vvx7Niy0yvhvHt4a68B?si=2e60f400352c4f24" width="300" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+      .title-spotify-section
+        hr
+        h2  ULTIMO ÁLBUM
+        hr
+      .spotify-list.album
+
+        <iframe src="https://open.spotify.com/embed/album/53F4qZCDBwulb9eoMuWHf2" width="100%" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+  
+
+block body-footer
+  include includes/footer
+  script(src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js")
+  script(src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.js")
+  script(src="https://unpkg.com/imagesloaded@4/imagesloaded.pkgd.js")
+  script(src='/js/masonry.js')
+
+

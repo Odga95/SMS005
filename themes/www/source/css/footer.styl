@@ -1,0 +1,196 @@
+footer
+  width: 100%
+  height: 100%
+  margin-top 70px
+  background: color-body
+  img
+    width 100%
+    height: 100%
+    object-fit: cover
+  .footer-container
+    max-width: 1200px
+    height: 100%
+    display: flex
+    justify-content: center
+    align-items: center
+    flex-direction: column
+    margin auto
+    .follow
+      display: flex
+      flex-direction: column
+      justify-content: center
+      align-items: flex-start
+      width: 100%
+      .follow-title
+        width: fit-content
+        margin-left: 0
+        padding: 15px 0px
+        hr
+          width: 30%
+          margin 10px 0px
+          border 2px solid color-first
+          transition: 0.3s
+        h2
+          font-family: font-s
+      .follow-title:hover hr
+        width: 110%
+      .icon:hover < hr
+        width: 110%
+      .follow-content
+        display: flex
+        justify-content: space-between
+        align-items: center
+        flex-wrap: wrap
+        .icon
+          width: 32px
+          height: 32px
+          display: flex
+          justify-content: center
+          align-items: center
+          padding: 10px 10px
+          color: color-white
+          border-radius: 4px
+          border 3px solid color-letter
+          margin 5px 
+          transition: 0.2s
+
+          .fa-brands
+            font-size: font-m
+        a:hover
+          background: color-fourth
+          border 3px solid color-fourth
+
+    .contact
+      width: 100%
+      height: auto
+      display: flex
+      justify-content: center
+      align-items: flex-start
+      flex-direction: column-reverse
+      @media tablet
+        flex-direction: row
+
+      aside,.contact-content
+        height: auto
+        padding: 50px 30px
+      aside
+        padding: 0px 30px
+        @media tablet
+          padding: 50px 30px
+      .contact-image
+        img
+          width: 100%
+          height: 100%
+          object-fit: cover
+      .contact-content
+        width: 100%
+        display: flex
+        flex-direction: column
+        justify-content: center
+        align-items: flex-start
+        @media tablet
+          width: 50%
+        .contact-title
+          filter: blur(0.5px )
+          color color-white
+          width: 100%
+          text-align: left
+          margin-bottom: 10px
+          hr
+            width: 40px
+            border 2px solid color-fourth
+            transition 0.3s 
+        .contact-title:hover hr
+          width: 70px
+        .contact-description
+          margin-bottom: 30px
+          color color-second
+        .number,.email
+          margin-bottom: 10px
+          display: flex
+          gap: 5px
+          .fa-solid
+            color color-fourth
+          a
+            color color-white
+            transition: 0.3s
+          a:hover
+            color color-first
+      aside
+        width: 100%
+        height: auto
+        margin auto
+        @media tablet
+          width: 50%
+        form
+          display: flex
+          flex-direction: column
+          align-items: center
+          margin auto
+          width: 100%
+          input, textarea
+            width 70%
+            padding 12px 20px
+            margin 8px 0
+            display inline-block
+            border-radius 4px
+            font-family fontfam
+            outline none
+            border none
+            background rgba(128, 128, 128, 0.2)
+            color color-letter
+            transition: 0.3s
+            border-bottom: 0px solid color-fourth
+          textarea
+            height: 200px
+          input:focus, textarea:focus
+            background: color-body
+            margin-bottom: -1px
+            border-bottom: 1px solid color-fourth
+            // border-color: internal-light-dark(rgb(118, 118, 118));
+          #bpriva
+            background: color-fourth
+            width: fit-content
+            transition: 0.2s
+            cursor: pointer
+          #bpriva:hover
+            font-weight: 700
+  .legal-container 
+    width 100%
+    height: fit-content
+    background: #ff0048
+    .legal-content
+      max-width: 1200px
+      display: flex
+      flex-direction: column
+      align-items: center
+      justify-content: center
+      margin auto
+      margin-top -5px
+      .links
+        width: fit-content
+        ul
+          width: 100%
+          display: flex
+          flex-direction: column
+          justify-content: center
+          align-items: center
+          @media tablet
+            flex-direction: row
+          li
+            list-style: none
+            a
+              color color-white
+              font-weight: 300
+            span
+              display: none
+              color color-fourth
+              font-weight: 700
+              @media tablet
+                display: contents
+      .banaky
+        color color-white
+        font-weight: 700
+        font-size: font-m
+
+    

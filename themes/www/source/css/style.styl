@@ -1,0 +1,768 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@100;200;300;400;500;600;700&display=swap');
+
+font-xs = 0.7em
+font-s = 0.8em
+font-m = 1.1em
+font-l = 1.6em
+font-xl = 2em
+font-xxl = 2.8em
+
+fontfam = 'Roboto Mono', monospace;
+
+color-white = #ffffff
+color-black = #000000
+
+color-first = #ff0048
+color-second = #706d6d
+color-third = #ff0d51
+color-fourth = #01ced1
+
+color-letter = #dddddd
+
+color-body = #1a1a1a
+
+
+movil = 'screen and (min-width: 576px)'
+tablet = 'screen and (min-width: 769px)'
+escritorio-xs = 'screen and (min-width: 850px)'
+escritorio-s = 'screen and (min-width: 992px)'
+escritorio-m = 'screen and (min-width: 1200px)'
+escritorio-l = 'screen and (min-width: 1400px)'
+
+*
+  margin 0px
+  padding 0px
+  -webkit-box-sizing border-box!important
+  -moz-box-sizing border-box!important
+  box-sizing border-box!important
+
+vendor(prop, args)
+  -webkit-{prop} args
+  -moz-{prop} args
+  {prop} args
+
+border-radius()
+  vendor('border-radius', arguments)
+
+transform()
+  vendor('transform', arguments)  
+
+transition()
+  vendor('transition', arguments)
+
+//Colores
+
+.color-white
+  color color-white
+.color-black
+  color color-black
+.color-letter
+  color color-letter
+.color-first
+  color color-first
+.color-second
+  color color-second
+.color-third
+  color color-third
+.color-fourth
+  color color-fourth
+.color-body
+  color color-body
+
+//Letras
+
+.fontfam
+  font-family fontfam
+
+.font-xs
+  font-size font-xs
+.font-s
+  font-size font-s
+.font-m
+  font-size font-m
+.font-l
+  font-size font-l
+.font-xl
+  font-size font-xl
+.font-xxl
+  font-size font-xxl
+
+
+//Estilos
+
+body
+  background: color-body
+  color color-white
+  font-family fontfam
+  h1
+    font-size: font-xxl
+  h2
+    font-size: font-xl
+    filter: blur(0.4px)
+  h3
+    font-size: font-l
+  h4
+    font-size: font-m
+  h5
+    font-size: font-s
+  h6
+    font-size: font-s
+  p
+    font-size: font-s
+  a 
+    font-size: font-s
+    text-decoration: none
+    color color-letter
+
+.container
+  max-width 1200px
+  margin auto
+  position: relative
+
+.container-full
+  width: 100%
+  
+
+//////////////////////////////////
+///////////   Slider   ///////////
+//////////////////////////////////
+
+.container-slider
+  max-width: 100%
+  margin auto
+.banner-slider
+  height: 100vh
+  width: 100%
+  @media escritorio-l
+    height: 90vh
+  
+  .bx-wrapper
+    border initial /* para eliminar el borde que trae por defecto */
+
+  .bxslider
+    width: 100% 
+    height:100vh
+    @media escritorio-l
+      height: 90vh
+  :root
+    --main-color rgb(251, 186, 0)
+
+  .slide-item
+    position: relative
+    width: 100% 
+    height: 100%
+    display: block
+    img
+      width: 100%
+      height: 100%
+      object-fit: cover
+      z-index: 1
+      position: relative
+
+  .info-slide
+    position absolute
+    top 20%
+    left 20%
+    width 60%
+    height 60%
+    margin auto
+    display flex
+    flex-direction column
+    align-items center
+    justify-content center
+
+  .info-slide p
+    text-align center
+    padding .8rem 1.5rem
+    
+    z-index: 2
+  .text-text
+    color #fff
+    text-transform lowercase
+    font-size 1.5rem
+
+  .text-text:first-letter
+    text-transform uppercase
+    font-weight normal
+
+  .text-one,
+  .text-two,
+  .text-three
+    text-transform uppercase
+    font-weight bold
+
+  .text-one
+    font-size 1.6rem
+    position relative
+
+  .text-one:before,
+  .text-one:after
+    content ""
+    width 18%
+    height 3px
+    background-color #fff
+    position absolute
+    top 50%
+
+  .text-one:before
+    left -16%
+    background: color-first
+
+  .text-one:after
+    right -16%
+    background:  color-first
+
+  .text-two
+    font-size 3.5rem
+    color var(--main-color)
+
+  .text-center
+    color #fff
+
+  .text-three
+    font-size 1.8rem
+    a
+      color color-fourth
+
+
+  @media screen and (max-width: 980px){
+    .info-slide{
+      left: 10%;    
+      width: 80%;
+    }
+    .text-text{
+      font-size: 1rem;
+    }
+    .text-one{
+      font-size: 1.4rem;
+    }
+    .text-one:before,
+    .text-one:after{
+      content: initial;
+    }
+    .text-two{
+      font-size: 2.5rem;
+    }
+    .text-three{
+      font-size: 1.2rem;
+    }
+  }
+
+  @media screen and (max-width: 520px){
+    .info-slide p{
+      padding: .4rem 1rem;
+    }
+    .text-one{
+      font-size: .8rem;
+    }
+    .text-two{
+      font-size: 1.6rem;
+    }
+    .text-three{
+      font-size: .8rem;
+    }
+  }
+
+
+  // Buttons pager inactive
+.bx-wrapper .bx-pager.bx-default-pager a
+  background: color-white !important
+  transform scale(0.7)
+  transition 0.5s
+
+  // Buttons pager - active
+.bx-wrapper .bx-pager.bx-default-pager a:hover, .bx-wrapper .bx-pager.bx-default-pager a.active, .bx-wrapper .bx-pager.bx-default-pager a:focus
+  background color-first !important
+  transform scale(1)
+
+// Buttons pager - position
+.bx-wrapper .bx-pager, .bx-wrapper .bx-controls-auto 
+    bottom: 15px !important;
+.bx-wrapper .bx-next,.bx-wrapper .bx-prev
+  filter: brightness(210%)
+// Buttons prev - next Slider
+
+//////////////////////////////////
+///////////   SWIPER   ///////////
+//////////////////////////////////
+
+.swiper 
+  margin-top 10vh
+  max-width 100%
+  height 100%
+  margin-bottom: 10vh
+  overflow: auto
+  padding: 10px
+  @media movil
+    max-width 500px
+  @media tablet
+    max-width 670px
+  @media escritorio-s
+    max-width 945px
+  h2
+    margin-left 10px
+    font-weight: 100
+    margin-bottom: 10px
+.swiper-wrapper-catalog
+  width: 100%
+  display: flex
+  flex-wrap: wrap
+  margin-top 70px
+  justify-content: flex-start
+  .swiper-slide
+    margin auto !important
+    margin-bottom: 50px !important
+    
+
+.catalogTitle
+  padding-top: 100px
+  font-size: font-xl
+.swiper-wrapper,.swiper-wrapper-catalog
+  height: fit-content
+  margin-left: 1px
+  padding: 10px
+  @media escritorio-s
+    margin-left: 0
+  .swiper-slide
+    width: 100% !important
+    max-height: 600px
+    border-radius 10px
+    margin-right: 20px
+    overflow hidden
+    -webkit-box-shadow: 0px 5px 5px 0px rgba(0,0,0,1);
+    -moz-box-shadow: 0px 5px 5px 0px rgba(0,0,0,1);
+    box-shadow: 0px 5px 5px 0px rgba(0,0,0,1);
+    padding: 0px
+    @media movil
+      margin-right: 15px
+      width: 485px !important
+    @media tablet
+      margin-left: 0px
+      width: 320px !important
+    @media escritorio-s
+      max-width: 300px !important
+    .image
+      width: 100%
+      height: 220px
+      -webkit-box-shadow: 0px 5px 5px 0px rgba(0,0,0,0.45);
+      -moz-box-shadow: 0px 5px 5px 0px rgba(0,0,0,0.45);
+      box-shadow: 0px 5px 5px 0px rgba(0,0,0,0.45);    
+      img
+        width: 100%
+        height: 100%
+        object-fit: cover
+    .info
+      display: flex
+      flex-direction: column
+      justify-content: space-between
+      align-items: center
+      padding: 25px 40px
+      width: 100%
+      height: 200px
+      .tag
+        padding: 1px 5px
+        color color-white
+        font-weight: 100
+        font-size: font-xs
+        background: color-first
+        border-radius 2px
+        transition 0.3s
+      .tag:hover
+        font-weight: 700
+      .title
+        max-width: auto
+        text-align: center
+        color color-white
+        font-weight: 700
+        font-size: font-m
+        display -webkit-box
+        -webkit-line-clamp 4
+        line-height  1.2
+        -webkit-box-orient vertical
+        text-overflow ellipsis
+        overflow hidden
+        transition width 1s
+      .fondo
+        position: absolute
+        top 50%
+        left: 50%
+        transform translate(-50%,-50%)
+        z-index -1
+        margin-top: -5px;
+        img
+          filter: blur(15px)invert(0)sepia(1) hue-rotate(200deg) saturate(80%)contrast(0.9)opacity(0.4);
+      
+        // .details
+
+//////////////////////////////////
+///////////   SWIPER   ///////////
+//////////////////////////////////
+
+.margin--top
+  margin-top -100px
+
+.fondo
+  opacity 0.5
+  width 100%
+  z-index:-1
+  position: relative
+  margin-top: -5px;
+  img
+    width 100%
+    object-fit: cover
+.image-post
+  width: 100%
+  height: 80vh
+  img
+    width: 100%
+    height: 100%
+    object-fit: cover
+.events-container,.page-container,.container-contact,.container-contact2
+  width: 100%
+  background: #8c0d31
+  margin-top: -5px
+  position: relative
+  z-index 1
+  .section-title 
+    max-width: 1000px
+    margin auto
+  .card-event 
+    overflow: hidden
+    border-radius 4px
+    background: color-body
+    position relative
+    width: 100%
+    height: fit-content
+    display: flex
+    flex-direction: column
+    justify-content: center
+    align-items: center
+    -webkit-box-shadow: 0px 5px 5px 0px rgba(0,0,0,0.45);
+    -moz-box-shadow: 0px 5px 5px 0px rgba(0,0,0,0.45);
+    box-shadow: 0px 5px 5px 0px rgba(0,0,0,0.45);
+    .image 
+      width: 100%
+      height: auto
+      display: block
+      -webkit-box-shadow: 0px 5px 5px 0px rgba(0,0,0,0.45);
+      -moz-box-shadow: 0px 5px 5px 0px rgba(0,0,0,0.45);
+      box-shadow: 0px 5px 5px 0px rgba(0,0,0,0.45);   
+      img
+        width: 100%
+        height: 100%
+        
+
+    .content 
+      width: 100%
+      height: auto
+      padding: 30px 20px
+      display: flex
+      justify-content: center
+      align-items: left
+      flex-direction: column
+      .title 
+        color color-white
+        font-weight: 700 !important
+        text-align: left
+        font-size: font-l
+        line-height: 1
+        transition 0.2s
+      .title:hover
+        color color-fourth
+      .date 
+        color color-letter
+        margin-top: 10px
+        font-size: 15px
+        font-weight: 700
+      p
+        display -webkit-box
+        -webkit-line-clamp 4
+        line-height  1
+        -webkit-box-orient vertical
+        text-overflow ellipsis
+        overflow hidden
+        margin-top: 30px
+
+      .button
+        margin-top: 70px 
+        padding: 5px 10px
+        width: fit-content
+        background: color-first
+        border-radius 4px
+        transition 0.2s
+      .button:hover
+        background: color-fourth
+        font-weight: 700
+
+.grid
+  margin auto
+  max-width 90%
+  @media movil
+    max-width 550px
+  @media tablet
+    max-width 670px
+  @media escritorio-s
+    max-width 975px
+
+/* clear fix */
+.grid:after 
+  content ''
+  display block
+  clear both
+/* ---- .grid-item ---- */
+.grid-sizer,
+.grid-item 
+  width 100%
+  margin-bottom: 30px;
+  @media movil
+    width 45%
+  @media tablet
+    width 30%
+.gutter-sizer
+  width: 10%;
+  @media tablet
+    width: 5%;
+.grid-item 
+  float left
+
+.grid-item img 
+  display block
+  max-width 100%
+
+//////////////////////////////////
+///////////   SPOTIFY   //////////
+//////////////////////////////////
+.title-spotify-section
+  padding: 10px
+  justify-content: center
+  align-items: center
+  display: flex
+  border-radius 4px
+  width: cal(fit-content + 50px)
+  font-weight: 700 
+  text-align: center
+  flex-direction: column
+  width: fit-content
+  margin auto
+  margin-top 70px
+
+  hr
+    margin: 10px 0px
+    height: 4px
+    background: color-first
+    width: 100%
+    border-color:  color-first
+  h2 
+    font-size: font-xxl
+
+.spotify-list
+  width: 100%
+  margin auto
+  margin-top 70px
+  display: flex
+  flex-wrap: wrap
+  justify-content: space-around
+.track
+  margin auto
+  iframe
+    width: 300px !important
+    height: 380px !important
+.album
+  width: 95%
+  height: 400px
+
+//////////////////////////////////
+///////////   ABOUT   ////////////
+//////////////////////////////////
+
+.biography
+  padding-top 10vh
+  display: flex
+  justify-content: center
+  align-items: flex-start
+  width: 100%
+  height: 100%
+  background: color-white
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 78%);
+  .image
+    width: 50%
+    height: 100%
+    clip-path: polygon(0 0, 100% 0%, 100% 72%, 0% 100%);
+    img
+      width: 100%
+      height: 100%
+      object-fit: cover
+  .history
+    color color-body
+    width: 50%
+    height: 100%
+    display: flex
+    flex-direction: column
+    justify-content: center
+    align-items: flex-start
+    padding: 50px 
+    overflow: hidden
+    .history-title
+      font-size: font-xl
+      font-weight: 700
+      color color-first
+    .history-content
+      p
+        letter-spacing: 3px
+        font-size: font-m
+        margin-bottom: 20px
+        color  color-second
+
+.biography-text-right,.biography-text-left
+  text-align: right
+  background: color-fourth
+  clip-path: polygon(58% 0, 100% 0, 100% 100%, 75% 100%, 0 100%, 0% 60%, 0 14%);
+  height: 100%
+  font-size: font-xl
+  padding: 20px 70px
+  margin-top -1px
+  h2,h3,h4,h5,h6
+    color color-white
+    font-weight: 700
+    margin: 20px 0px
+  h2
+    font-size: font-xl
+  h3
+    font-size: font-l
+  h4
+    font-size: font-m
+  h5
+    font-size: font-s
+  p
+    margin-bottom: 20px
+
+.biography-text-left
+  background: color-first
+  text-align: left
+  clip-path: polygon(30% 0, 100% 18%, 100% 100%, 75% 100%, 0 100%, 0% 60%, 0 0);
+
+//////////////////////////////////
+////////////   PAGE   ////////////
+//////////////////////////////////
+
+.page-container
+  font-size: font-xl
+  padding: 0px 70px
+  display: flex
+  flex-direction: column
+  h2,h3,h4,h5,h6
+    color color-white
+    font-weight: 700
+    margin-bottom: 20px
+  h2 
+    font-size: font-xl
+  h3 
+    font-size: font-l
+  h4 
+    font-size: font-m
+  h5 
+    font-size: font-s
+  p
+    margin-bottom: 20px 
+
+  ul 
+    li
+      list-style: none
+      margin-bottom: 20px
+      a
+        color color-fourth
+      a,p
+        margin-left: 25px
+      a:hover
+        text-decoration: underline
+  img
+    max-width: 600px
+    height: auto
+    margin auto
+    margin: 70px auto
+    border-radius 10px
+  
+  .enlace
+    margin: 70px auto
+    padding: 15px 50px
+    width: fit-content
+    background: color-first
+    border-radius 4px
+    transition 0.2s
+    color color-white
+    font-size: font-s
+    border none
+    cursor pointer 
+  .enlace:hover
+    background: color-fourth
+
+
+//////////////////////////////////
+////////////   CONTACT   /////////
+//////////////////////////////////
+
+.container-contact,.container-contact2
+  width: 100%
+  height: 100%
+  display: flex
+  flex-direction: row
+  justify-content: center
+  align-items: center
+  overflow: hidden
+  padding: 15vh 0px 0vh 0vh
+  .contact-image,.contact-container
+    width: 50%
+    height: 100%
+  .contact-image
+    img
+      width: 100%
+      height: 100%
+      clip-path: polygon(0 0, 70% 0, 100% 0, 77% 100%, 0 100%, 0% 50%);
+      object-fit: cover
+  .contact-container
+    .box-contact
+        width: 270px
+        height: 100%
+        margin: auto
+        display: flex
+        justify-content: center
+        align-items: center
+        flex-direction: column
+      img
+        width: 180px
+        height: 180px
+        object-fit: cover
+        border-radius 10px
+      p
+        text-align: center
+        margin-bottom: 15px
+      .info
+        display: flex
+        gap 10px
+
+.container-contact2
+  flex-direction: row-reverse
+  .contact-image
+    img
+      clip-path: polygon(0 0, 100% 0, 100% 43%, 100% 100%, 42% 100%, 41% 100%);
+
+
+.notFound 
+  height: 100vh
+  display: flex
+  flex-direction: column    
+  justify-content: center
+  align-items: center
+  text-align: center
+  font-size: font-l
+  background: color-first
+  clip-path: polygon(18% 5%, 100% 0, 94% 85%, 0% 100%);
+  h1
+    color color-fourth
+    font-size: font-xxl
+  p
+    font-size: font-xs
+    padding: 20px 30px
+
+@import 'header.styl'
+@import 'footer.styl'
